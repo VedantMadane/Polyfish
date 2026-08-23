@@ -52,7 +52,7 @@ The one perennial item: training the network well still needs monster compute.
 ## AI Architecture
 
 - **`polyfish-rs/src/ai/gumbel_mcts.rs`**: Gumbel Alpha-Zero search — the one self-play training actually runs.
-- **`polyfish-rs/src/ai/mcts_zero.rs`**: The PUCT Alpha-Zero MCTS (`original_mcts_zero.rs` is an older implementation kept for comparison; the unused `mcts.rs` has been deleted).
+- **`polyfish-rs/src/ai/mcts_zero.rs`**: The PUCT Alpha-Zero MCTS (the unused `mcts.rs` and legacy `original_mcts_zero.rs` have been deleted).
 - **`polyfish-rs/src/ai/heuristic_mcts.rs`**: Network-free MCTS for UI analysis and the interactive `trainer` binary.
 - **`polyfish-rs/src/ai/network.rs`**: `PolyZeroNet` — candle ResNet trunk plus cross-attention, a decomposed policy, and a value head.
 - **`polyfish-rs/src/ai/mapper.rs`**: Maps moves onto the four policy heads (action type, source, target, option) so the policy is independent of legal-move ordering.
